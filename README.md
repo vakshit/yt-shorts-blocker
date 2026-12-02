@@ -1,0 +1,1 @@
+This script can be used to run for the website youtube.com using the extension [user-javascript-and-css](https://chromewebstore.google.com/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld).
